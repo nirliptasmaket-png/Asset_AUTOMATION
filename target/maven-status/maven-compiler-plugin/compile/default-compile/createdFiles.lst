@@ -1,0 +1,6 @@
+Automation\LoginDataReader$Account.class
+Automation\TestJsonReader.class
+Automation\LoginDataReader.class
+Automation\LoginTest.class
+Automation\SequentialJsonLogin.class
+Automation\ParallelLoginTest.class
