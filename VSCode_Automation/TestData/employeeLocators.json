@@ -1,0 +1,68 @@
+
+{
+  "EmployeePage": {
+"EmployeesMenu": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'r-1loqt21') and .//div[normalize-space()='Employees']]"
+},
+    "AddEmployeeButton": {
+      "type": "xpath",
+      "value": "//div[normalize-space()='Add Employee']"
+    },
+    "FirstName": {
+      "type": "xpath",
+      "value": "//input[@placeholder='Enter first name']"
+    },
+    "MiddleName": {
+      "type": "xpath",
+      "value": "//input[@placeholder='Enter middle name (optional)']"
+    },
+    "LastName": {
+      "type": "xpath",
+      "value": "//input[@placeholder='Enter last name']"
+    },
+    "Email": {
+      "type": "xpath",
+      "value": "//input[@placeholder='Enter email address']"
+    },
+    "Mobile": {
+      "type": "xpath",
+      "value": "//input[@placeholder='Enter 10-digit mobile number']"
+    },
+    "UserTypeDropdown": {
+    "type": "xpath",
+    "value": "//div[@tabindex='0' and contains(@class,'justify-between') and .//div[normalize-space()='Employee']]"
+    },
+    "EmployeeOption": {
+      "type": "xpath",
+      "value": "//div[normalize-space()='Employee']"
+    },
+    "WarehouseAccessDropdown": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'justify-between') and .//div[contains(normalize-space(),'selected') or normalize-space()='Select one or more warehouses']]"
+    },
+    
+"WH01": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'r-1loqt21') and .//div[normalize-space()='WH 01']]"
+},
+"WH02": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'r-1loqt21') and .//div[normalize-space()='WH 02']]"
+},
+
+"WH03": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'r-1loqt21') and .//div[normalize-space()='WH 03']]"
+},
+"CreateEmployeeButton": {
+  "type": "xpath",
+  "value": "//div[@tabindex='0' and contains(@class,'r-1loqt21') and .//div[normalize-space()='Create Employee']]"
+},
+"EmployeeCreatedNotice": {
+  "type": "xpath",
+  "value": "//*[normalize-space()='Employee created successfully.']"
+}
+
+  }
+}

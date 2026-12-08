@@ -9,7 +9,7 @@ public class TestJsonReader {
 
         List<LoginDataReader.Account> accounts =
                 LoginDataReader.readAccounts(
-                    "VSCode_Automation/TestData/loginData.json"
+                    "TestData/loginData.json"
                 );
 
         System.out.println("Total accounts: " + accounts.size());

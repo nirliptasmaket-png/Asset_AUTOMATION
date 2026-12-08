@@ -1,0 +1,202 @@
+[
+  {
+    "SLNo.": 1,
+    "FirstName": "Aarav",
+    "MiddleName": "Kumar",
+    "LastName*": "Sharma",
+    "Email": "yeyeri7240@linuzer.com",
+    "Mobile*": "9876543210",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 02, WH 03"
+  },
+  {
+    "SLNo.": 2,
+    "FirstName": "Priya",
+    "MiddleName": "kumari",
+    "LastName*": "Nair",
+    "Email": "naheho2804@linuzer.com",
+    "Mobile*": "9823456781",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 02"
+  },
+  {
+    "SLNo.": 3,
+    "FirstName": "Rohan",
+    "MiddleName": "Singh",
+    "LastName*": "Verma",
+    "Email": "pidovaj414@linuzer.com",
+    "Mobile*": "9811223344",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01"
+  },
+  {
+    "SLNo.": 4,
+    "FirstName": "Ananya",
+    "MiddleName": "Devi",
+    "LastName*": "Patel",
+    "Email": "mesir79268@linuzer.com",
+    "Mobile*": "9898765432",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 02, WH 03"
+  },
+  {
+    "SLNo.": 5,
+    "FirstName": "Vikram",
+    "MiddleName": "Raj",
+    "LastName*": "Das",
+    "Email": "cacemec809@lazago.com",
+    "Mobile*": "9830112233",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 03"
+  },
+  {
+    "SLNo.": 6,
+    "FirstName": "Sneha",
+    "MiddleName": "",
+    "LastName*": "Reddy",
+    "Email": "yahiseg790@linuzer.com",
+    "Mobile*": "9848012345",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 03"
+  },
+  {
+    "SLNo.": 7,
+    "FirstName": "Karthik",
+    "MiddleName": "Subramanian",
+    "LastName*": "Iyer",
+    "Email": "karthik.iyer@company.com",
+    "Mobile*": "9840987654",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 02"
+  },
+  {
+    "SLNo.": 8,
+    "FirstName": "Meera",
+    "MiddleName": "Kumari",
+    "LastName*": "Joshi",
+    "Email": "meera.joshi@company.com",
+    "Mobile*": "9820556677",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 02, WH 03"
+  },
+  {
+    "SLNo.": 9,
+    "FirstName": "Arjun",
+    "MiddleName": "Pratap",
+    "LastName*": "Rathore",
+    "Email": "arjun.rathore@company.com",
+    "Mobile*": "9829098765",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01"
+  },
+  {
+    "SLNo.": 10,
+    "FirstName": "Divya",
+    "MiddleName": "",
+    "LastName*": "Mohanty",
+    "Email": "divya.mohanty@company.com",
+    "Mobile*": "9861234567",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 02"
+  },
+  {
+    "SLNo.": 11,
+    "FirstName": "Siddharth",
+    "MiddleName": "Narayan",
+    "LastName*": "Menon",
+    "Email": "siddharth.menon@company.com",
+    "Mobile*": "9847011223",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 02, WH 03"
+  },
+  {
+    "SLNo.": 12,
+    "FirstName": "Neha",
+    "MiddleName": "Rani",
+    "LastName*": "Gupta",
+    "Email": "neha.gupta@company.com",
+    "Mobile*": "9810234567",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01"
+  },
+  {
+    "SLNo.": 13,
+    "FirstName": "Aditya",
+    "MiddleName": "",
+    "LastName*": "Kulkarni",
+    "Email": "aditya.kulkarni@company.com",
+    "Mobile*": "9822334455",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 03"
+  },
+  {
+    "SLNo.": 14,
+    "FirstName": "Pooja",
+    "MiddleName": "Lakshmi",
+    "LastName*": "Hegde",
+    "Email": "pooja.hegde@company.com",
+    "Mobile*": "9845098765",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 02"
+  },
+  {
+    "SLNo.": 15,
+    "FirstName": "Rahul",
+    "MiddleName": "Dev",
+    "LastName*": "Chatterjee",
+    "Email": "rahul.chatterjee@company.com",
+    "Mobile*": "9831045678",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 02, WH 03"
+  },
+  {
+    "SLNo.": 16,
+    "FirstName": "Kavita",
+    "MiddleName": "",
+    "LastName*": "Mishra",
+    "Email": "kavita.mishra@company.com",
+    "Mobile*": "9437012345",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01, WH 03"
+  },
+  {
+    "SLNo.": 17,
+    "FirstName": "Manish",
+    "MiddleName": "Chandra",
+    "LastName*": "Tiwari",
+    "Email": "manish.tiwari@company.com",
+    "Mobile*": "9835067890",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 02"
+  },
+  {
+    "SLNo.": 18,
+    "FirstName": "Swati",
+    "MiddleName": "Priya",
+    "LastName": "Panda",
+    "Email": "swati.panda@company.com",
+    "Mobile": "9438054321",
+    "UserType": "Employee",
+    "WarehouseAccess*": "WH 02, WH 03"
+  },
+  {
+    "SLNo.": 19,
+    "FirstName": "Nikhil",
+    "MiddleName": "",
+    "LastName*": "Bansal",
+    "Email": "nikhil.bansal@company.com",
+    "Mobile*": "9818098765",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 01"
+  },
+  {
+    "SLNo.": 20,
+    "FirstName": "Tanvi",
+    "MiddleName": "Suresh",
+    "LastName*": "Deshmukh",
+    "Email": "tanvi.deshmukh@company.com",
+    "Mobile*": "9821076543",
+    "UserType*": "Employee",
+    "WarehouseAccess*": "WH 03"
+  }
+]
